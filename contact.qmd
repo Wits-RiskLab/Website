@@ -23,8 +23,8 @@ title: "Contact"
     <div class="contact-icon">📧</div>
     <div class="contact-title">Email</div>
 <div class="contact-text">
-  <a href="mailto:your-email@wits.ac.za" class="contact-link">
-   rendani.mbuvha@wits.ac.za
+  <a href="mailto:risklab.ssas@wits.ac.za" class="contact-link">
+    risklab.ssas@wits.ac.za
   </a>
 </div>
   </div>
