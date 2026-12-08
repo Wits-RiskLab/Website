@@ -1,0 +1,343 @@
+---
+title: ""
+description: "Advancing Risk Analytics & Actuarial Science through innovative research at the University of the Witwatersrand"
+format:
+  html:
+    title-block-style: none
+---
+
+```{=html}
+
+<style>
+.hero-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100dvw;
+  height: 100dvh;
+  pointer-events: none;
+  z-index: 2;
+  touch-action: none;
+}
+</style>
+
+<!-- ═══════════════════════════════════════════
+     HERO SECTION
+     ═══════════════════════════════════════════ -->
+<div class="hero-section">
+  <img src="images/hero-bg.png" alt="" class="hero-bg" />
+  <div class="hero-overlay"></div>
+  <canvas id="hero-particles" class="hero-canvas" aria-hidden="true"></canvas>
+  <div class="hero-content">
+    <img src="images/logo.png" alt="WITS Old Mutual Insure Risk Lab" class="hero-logo" />
+
+    <div class="hero-badges">
+      <span class="badge">University of the Witwatersrand, Johannesburg</span>
+    </div>
+
+    <h1 class="hero-title">
+      WITS Old Mutual Insure<br />
+      <span class="gold">Risk Lab</span>
+    </h1>
+
+    <p class="hero-tagline">
+      Advancing Risk Analytics Through Rigorous Research
+    </p>
+    <p class="hero-subtitle">
+      A collaborative research laboratory driving solutions to complex challenges in climate, health, and insurance
+    </p>
+
+    <div class="hero-buttons">
+      <a href="research.qmd" class="hero-btn-primary">
+        Explore Our Research →
+      </a>
+      <a href="team.qmd" class="hero-btn-secondary">
+        👥 Meet the Team
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     STATS BAR
+     ═══════════════════════════════════════════ -->
+<div class="stats-bar text-center">
+  <div class="container">
+    <div class="row g-4 justify-content-center">
+      <div class="col-6 col-md-3 stat-item">
+        <div class="stat-number">30+</div>
+        <div class="stat-label">Researchers</div>
+      </div>
+      <div class="col-6 col-md-3 stat-item">
+        <div class="stat-number">10+</div>
+        <div class="stat-label">Research Areas</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     ABOUT PREVIEW
+     ═══════════════════════════════════════════ -->
+<div class="bg-light-section" style="padding: 5rem 0;">
+  <div class="container">
+    <div class="section-title-wrapper">
+      <span class="section-badge badge-navy">About Us</span>
+      <h2>Who We Are</h2>
+      <div class="gold-line"></div>
+      <p style="color: #666; max-width: 700px; margin: 0 auto; font-size: 1.05rem; line-height: 1.8;">
+        The WITS Old Mutual Insure Risk Lab is a pioneering research laboratory
+        established through a partnership between the University of the
+        Witwatersrand's School of Statistics and Actuarial Science and Old Mutual
+        Insure.
+      </p>
+    </div>
+
+    <div class="row g-4 mt-4 justify-content-center">
+      <div class="col-md-4">
+        <div class="about-value-card">
+         <div class="about-value-icon">🎯</div>
+          <div>
+            <div class="about-value-title">Our Mission</div>
+            <div class="about-value-text">
+              To solve complex risk problems facing African communities and industries through rigorous quantitative research. We develop methods that work in practice, not just in theory, and ensure our findings reach those who can use them.
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="about-value-card">
+          <div class="about-value-icon">🌍</div>
+          <div>
+            <div class="about-value-title">Our Vision</div>
+            <div class="about-value-text">
+              An African-led research environment where local expertise shapes global standards in risk assessment. We aim to demonstrate that world-class quantitative research can emerge from and serve the continent.
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="about-value-card">
+         <div class="about-value-icon">🏆</div>
+          <div>
+            <div class="about-value-title">Our Values</div>
+            <div class="about-value-text">
+              Rigour: methods that hold up to scrutiny. Transparency: open data, open code, clear communication. Collaboration: across disciplines, institutions, and sectors. Relevance: research that addresses real problems. Development: growing expertise at all career stages.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-4">
+      <a href="about.qmd" class="hero-btn-primary" style="display: inline-block;">
+        Learn More →
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- RESEARCH PREVIEW -->
+<div style="padding: 5rem 0; background: white;">
+  <div class="container">
+    <div class="section-title-wrapper">
+      <span class="section-badge badge-navy">Research Focus</span>
+      <h2>Our Research Areas</h2>
+      <div class="gold-line"></div>
+      <p style="color: #666; max-width: 700px; margin: 0 auto; font-size: 1.05rem; line-height: 1.8;">
+        Our research spans a broad spectrum of statistical and actuarial disciplines,
+        united by the goal of advancing quantitative risk assessment methodologies.
+      </p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="research-card">
+         <div class="research-card-icon">🌡️</div>
+          <div class="research-card-title">Climate Risk Modelling</div>
+          <div class="research-card-text">
+            Developing spatial and temporal models for extreme weather events,
+            seasonal forecasting, and climate-resilient insurance pricing across
+            African regions.
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="research-card">
+          <div class="research-card-icon">🏥</div>
+          <div class="research-card-title">Health & Survival Analysis</div>
+          <div class="research-card-text">
+            Applying survival analysis and machine learning to infectious disease
+            dynamics, mortality modelling, and public health risk assessment.
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="research-card">
+         <div class="research-card-icon">🗺️</div>
+          <div class="research-card-title">Spatial Statistics</div>
+          <div class="research-card-text">
+            Using geostatistical methods for
+            environmental monitoring, wastewater surveillance, and regional risk mapping.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-4">
+      <a href="research.qmd" class="hero-btn-primary" style="display: inline-block;">
+        View All Research →
+      </a>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  const canvas = document.getElementById('hero-particles');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  let W = 0, H = 0, DPR = 1, particles = [];
+  const mouse = { x: -9999, y: -9999, active: false };
+    let lastScrollY = window.scrollY;
+
+  const DOT_WHITE = 'rgba(255, 255, 255, 0.75)';
+  const DOT_GOLD  = 'rgba(212, 175, 85, 0.95)';
+  const LINE_RGB  = '212, 175, 85';
+  const LINK_DIST = 180;
+  const MOUSE_RADIUS = 200;
+
+    let lastW = 0, lastH = 0;
+  function resize() {
+    DPR = Math.min(window.devicePixelRatio || 1, 2);
+    const vv = window.visualViewport;
+    const newW = vv ? Math.round(vv.width) : window.innerWidth;
+    const newH = vv ? Math.round(vv.height) : window.innerHeight;
+
+    // Ignore small height changes (mobile address bar toggling ~60-120px)
+    const widthChanged = Math.abs(newW - lastW) > 30;
+    const heightChanged = Math.abs(newH - lastH) > 150;
+    if (!widthChanged && !heightChanged && particles.length > 0) {
+      // Still resize canvas to match current visual viewport, no rebuild
+      W = newW; H = newH;
+      canvas.width = W * DPR;
+      canvas.height = H * DPR;
+      canvas.style.width = W + 'px';
+      canvas.style.height = H + 'px';
+      ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+      return;
+    }
+
+    W = newW; H = newH;
+    lastW = W; lastH = H;
+    canvas.width = W * DPR;
+    canvas.height = H * DPR;
+    canvas.style.width = W + 'px';
+    canvas.style.height = H + 'px';
+    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+
+    // Fewer particles on small screens
+    const isMobile = W < 700;
+    const divisor = isMobile ? 9000 : 5000;
+    const cap = isMobile ? 120 : 280;
+    const target = Math.min(Math.max(Math.floor((W * H) / divisor), 30), cap);
+    particles = [];
+    for (let i = 0; i < target; i++) {
+      particles.push({
+        x: Math.random() * W,
+        y: Math.random() * H,
+        vx: (Math.random() - 0.5) * 0.3,
+        vy: (Math.random() - 0.5) * 0.3,
+        r: 0.9 + Math.random() * 2.0,
+        gold: Math.random() < 0.45
+      });
+    }
+  }
+
+   function drawFrame() {
+    // Scroll the particle field with the page
+    const currentScrollY = window.scrollY;
+    const scrollDelta = currentScrollY - lastScrollY;
+    lastScrollY = currentScrollY;
+
+    if (scrollDelta !== 0) {
+      for (const p of particles) {
+        p.y -= scrollDelta;
+        if (p.y < -15) p.y = H + 15;
+        else if (p.y > H + 15) p.y = -15;
+      }
+    }
+
+    ctx.clearRect(0, 0, W, H);
+    
+
+    for (const p of particles) {
+      if (mouse.active) {
+        const dx = p.x - mouse.x, dy = p.y - mouse.y;
+        const d2 = dx * dx + dy * dy;
+        if (d2 < MOUSE_RADIUS * MOUSE_RADIUS && d2 > 1) {
+          const d = Math.sqrt(d2);
+          const f = (1 - d / MOUSE_RADIUS) * 0.18;
+          p.vx += (dx / d) * f;
+          p.vy += (dy / d) * f;
+        }
+      }
+      p.vx *= 0.985; p.vy *= 0.985;
+      p.vx += (Math.random() - 0.5) * 0.012;
+      p.vy += (Math.random() - 0.5) * 0.012;
+      const sp = Math.hypot(p.vx, p.vy);
+      if (sp > 1.2) { p.vx = (p.vx / sp) * 1.2; p.vy = (p.vy / sp) * 1.2; }
+      p.x += p.vx; p.y += p.vy;
+      if (p.x < -15) p.x = W + 15;
+      if (p.x > W + 15) p.x = -15;
+      if (p.y < -15) p.y = H + 15;
+      if (p.y > H + 15) p.y = -15;
+    }
+
+    for (let i = 0; i < particles.length; i++) {
+      for (let j = i + 1; j < particles.length; j++) {
+        const a = particles[i], b = particles[j];
+        const dx = a.x - b.x, dy = a.y - b.y;
+        const d2 = dx * dx + dy * dy;
+        if (d2 < LINK_DIST * LINK_DIST) {
+          const alpha = (1 - Math.sqrt(d2) / LINK_DIST) * 0.42;
+          ctx.strokeStyle = 'rgba(' + LINE_RGB + ',' + alpha + ')';
+          ctx.lineWidth = 0.7;
+          ctx.beginPath();
+          ctx.moveTo(a.x, a.y);
+          ctx.lineTo(b.x, b.y);
+          ctx.stroke();
+        }
+      }
+    }
+
+    for (const p of particles) {
+      ctx.fillStyle = p.gold ? DOT_GOLD : DOT_WHITE;
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+      ctx.fill();
+    }
+  }
+
+  let rafId = null, running = false;
+  function loop() { drawFrame(); rafId = requestAnimationFrame(loop); }
+  function start() { if (running || reduced) return; running = true; rafId = requestAnimationFrame(loop); }
+  function stop() { running = false; if (rafId) cancelAnimationFrame(rafId); rafId = null; }
+
+    window.addEventListener('pointermove', (e) => {
+    mouse.x = e.clientX;
+    mouse.y = e.clientY;
+    mouse.active = true;
+  });
+  window.addEventListener('pointerup', () => { mouse.active = false; });
+  window.addEventListener('touchend', () => { mouse.active = false; });
+  document.addEventListener('mouseleave', () => { mouse.active = false; });
+
+  window.addEventListener('resize', () => { resize(); drawFrame(); });
+  resize();
+  drawFrame();
+  if (!reduced) start();
+})();
+</script>
+```

@@ -1,0 +1,383 @@
+---
+title: "Research"
+---
+
+
+```{=html}
+<div style="padding: 5rem 0; background: white;">
+  <div class="container">
+    <div class="section-title-wrapper">
+      <span class="section-badge badge-navy">Research Focus</span>
+      <h2>Our Research Areas</h2>
+      <div class="gold-line"></div>
+      <p style="color: #666; max-width: 700px; margin: 0 auto; font-size: 1.05rem; line-height: 1.8;">
+        Our research spans a broad spectrum of statistical and actuarial
+        disciplines, united by the goal of advancing quantitative risk
+        assessment methodologies.
+      </p>
+    </div>
+
+    <div class="row g-4">
+  <!-- 1. Climate Risk Modelling -->
+  <div class="col-md-4">
+    <div class="research-card">
+      <div class="research-card-icon">🌡️</div>
+      <div class="research-card-title">Climate Risk Modelling</div>
+      <div class="research-card-text">
+        Developing spatial and temporal models for extreme weather events,
+        seasonal forecasting, and climate-resilient insurance pricing across
+        African regions. This includes heatwaves, drought, and flood risk assessment.
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Machine Learning & AI -->
+  <div class="col-md-4">
+    <div class="research-card">
+     <div class="research-card-icon">🧠</div>
+      <div class="research-card-title">Machine Learning & AI</div>
+      <div class="research-card-text">
+        Applying deep learning, neural networks, and ensemble methods to
+        insurance and health datasets for improved prediction and risk classification.
+        We explore supervised and unsupervised learning for actuarial applications.
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Health & Survival Analysis -->
+  <div class="col-md-4">
+    <div class="research-card">
+      <div class="research-card-icon">🏥</div>
+      <div class="research-card-title">Health & Survival Analysis</div>
+      <div class="research-card-text">
+        Studying mortality trends, infectious disease dynamics, and longevity risk
+        using survival analysis and machine learning methods. This includes
+        under-five mortality, maternal health, and Bayesian mortality projections.
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. Spatial Statistics -->
+  <div class="col-md-4">
+    <div class="research-card">
+      <div class="research-card-icon">🗺️</div>
+      <div class="research-card-title">Spatial Statistics</div>
+      <div class="research-card-text">
+        Using geostatistical methods, kriging, and spatial copula frameworks for
+        environmental monitoring, regional risk mapping, and wastewater surveillance.
+        This includes Bayesian spatial modelling for public health and insurance.
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. Data Visualisation -->
+  <div class="col-md-4">
+    <div class="research-card">
+      <div class="research-card-icon">📊</div>
+      <div class="research-card-title">Data Visualisation</div>
+      <div class="research-card-text">
+        Developing multivariate visualisation techniques including biplots,
+principal surfaces, and goodness-of-fit diagnostics. This includes
+interactive dashboards using RShiny for exploring high-dimensional data.
+      </div>
+    </div>
+  </div>
+
+  <!-- 6. Risk & Insurance Analytics -->
+  <div class="col-md-4">
+    <div class="research-card">
+    <div class="research-card-icon">🛡️</div>
+      <div class="research-card-title">Risk & Insurance Analytics</div>
+      <div class="research-card-text">
+        Developing pricing, reserving, and capital assessment models for
+        general and life insurance. This includes catastrophe modelling,
+        dependence structures, and stochastic simulations for portfolio risk.
+      </div>
+    </div>
+  </div>
+  
+    <!-- 7. Multivariate Methods -->
+  <div class="col-md-4">
+    <div class="research-card">
+      <div class="research-card-icon">📐</div>
+      <div class="research-card-title">Multivariate Methods</div>
+      <div class="research-card-text">
+        Extending classical multivariate techniques to high-dimensional settings,
+        including Generalised Singular Value Decomposition (GSVD) approaches to
+        MANOVA and Canonical Variate Analysis, with applications to complex
+        actuarial and financial data.
+      </div>
+    </div>
+  </div>
+  
+    <!-- 8. Energy & Financial Forecasting -->
+  <div class="col-md-4">
+    <div class="research-card">
+      <div class="research-card-icon">⚡</div>
+      <div class="research-card-title">Energy & Financial Forecasting</div>
+      <div class="research-card-text">
+        Developing multivariate time series methods for forecasting electricity
+        prices, demand, and financial market variables in South African and
+        African markets. This includes regime-switching models and dependence
+        structures in energy portfolios.
+      </div>
+    </div>
+    </div>
+  
+    </div>   
+  </div>     
+</div>       
+
+<!-- Current Projects Section -->
+<div class="bg-light-section" style="padding: 5rem 0;">
+  <div class="container">
+    <div class="section-title-wrapper">
+      <span class="section-badge badge-gold">Current Work</span>
+      <h2>Projects in Progress</h2>
+      <div class="gold-line"></div>
+      <p style="color: #666; max-width: 700px; margin: 0 auto; font-size: 1.05rem; line-height: 1.8;">
+        The lab is establishing its research programme. Current student
+        projects are underway, with outputs expected in the coming years.
+      </p>
+    </div>
+
+    <div class="row g-4 justify-content-center">
+      <div class="col-lg-8">
+        <div style="border-left: 3px solid var(--color-navy); padding-left: 2rem;">
+
+          <div style="margin-bottom: 1.5rem;">
+            <p style="font-weight: 600; color: var(--color-navy) !important; margin-bottom: 0.25rem;">
+              Climate Risk and Insurance Pricing
+            </p>
+            <p style="color: #666; font-size: 0.9rem; line-height: 1.7;">
+              Odey Mofokeng (MSc Statistics) is developing Bayesian spatial
+              copula frameworks for insurance pricing in KwaZulu-Natal,
+              examining flood and drought risk through geostatistical methods. Expected completion: December 2026
+            </p>
+          </div>
+
+          <div style="margin-bottom: 1.5rem;">
+            <p style="font-weight: 600; color: var(--color-navy) !important; margin-bottom: 0.25rem;">
+              Climate Exposure and Health Risk
+            </p>
+            <p style="color: #666; font-size: 0.9rem; line-height: 1.7;">
+              Aphiwe Ngcobo (Honours Statistics) is examining how extreme heat,
+              drought, and heavy rainfall affect vulnerable populations in
+              Gauteng, combining climate data with public health analysis. Expected completion: December 2026
+            </p>
+          </div>
+          
+                    <div style="margin-bottom: 1.5rem;">
+            <p style="font-weight: 600; color: var(--color-navy) !important; margin-bottom: 0.25rem;">
+              Multivariate Methods for High-Dimensional Data
+            </p>
+            <p style="color: #666; font-size: 0.9rem; line-height: 1.7;">
+              Lazola Ntanjana (MSc Statistics) is developing a Generalised
+              Singular Value Decomposition (GSVD) approach to MANOVA for
+              high-dimensional data. Expected completion: February 2027.
+            </p>
+          </div>
+
+          <div style="margin-bottom: 1.5rem;">
+            <p style="font-weight: 600; color: var(--color-navy) !important; margin-bottom: 0.25rem;">
+              Forecasting South African Electricity Prices
+            </p>
+            <p style="color: #666; font-size: 0.9rem; line-height: 1.7;">
+              Awelani Phaswana (MSc Statistics) is developing multivariate
+              approaches for forecasting electricity prices in South Africa,
+              combining time series methodology with the realities
+              of the energy market. Expected completion: December 2027.
+            </p>
+          </div>
+
+          <div style="margin-bottom: 1.5rem;">
+            <p style="font-weight: 600; color: var(--color-navy) !important; margin-bottom: 0.25rem;">
+              Goodness-of-Fit for Canonical Variate Analysis Biplots
+            </p>
+            <p style="color: #666; font-size: 0.9rem; line-height: 1.7;">
+              Jessie Leukes (MSc Statistics) is developing measures of fit for
+              Canonical Variate Analysis biplots based on the Generalised
+              Singular Value Decomposition, providing robust diagnostics for
+              assessing how well these biplots represent the underlying data
+              structure. Expected completion: December 2027.
+            </p>
+          </div>
+          
+                    <div style="margin-bottom: 1.5rem;">
+            <p style="font-weight: 600; color: var(--color-navy) !important; margin-bottom: 0.25rem;">
+              Risk Set Sampling in Random Survival Forests
+            </p>
+            <p style="color: #666; font-size: 0.9rem; line-height: 1.7;">
+              Nontsikelelo Wittes (Honours Data Science) is investigating the
+              effect of risk set sampling on Random Forest Survival models in
+              the presence of censoring, examining how sampling choices at each
+              event time influence model performance and stability.
+            </p>
+          </div>
+          
+                    <div style="margin-bottom: 1.5rem;">
+            <p style="font-weight: 600; color: var(--color-navy) !important; margin-bottom: 0.25rem;">
+              Deep Learning for ESG Scores and Risk Measures
+            </p>
+            <p style="color: #666; font-size: 0.9rem; line-height: 1.7;">
+              Steven Mphaya (PhD Statistical Data Science) is developing deep
+              learning methods for modelling ESG scores and risk measures,
+              exploring how neural network architectures can capture the complex,
+              multidimensional relationships underlying sustainability ratings
+              and their implications for financial risk.
+            </p>
+          </div>
+          
+                    <div style="margin-bottom: 1.5rem;">
+            <p style="font-weight: 600; color: var(--color-navy) !important; margin-bottom: 0.25rem;">
+              Should I Trust My Sell-Side Analyst?
+            </p>
+            <p style="color: #666; font-size: 0.9rem; line-height: 1.7;">
+              Daniel Morris and Jonathan Stagman (Honours Actuarial Science) are
+              investigating the reliability of sell-side analyst forecasts and
+              recommendations.
+            </p>
+          </div>
+          
+                    <div style="margin-bottom: 1.5rem;">
+            <p style="font-weight: 600; color: var(--color-navy) !important; margin-bottom: 0.25rem;">
+              Natural Disaster Impacts on Residential Property Prices
+            </p>
+            <p style="color: #666; font-size: 0.9rem; line-height: 1.7;">
+              Gianluca Caldeira and Rhys Meyer (Honours Actuarial Science) are
+              investigating how natural disasters affect residential property
+              prices in South Africa, using the 2017 Knysna fires and the
+              KwaZulu-Natal floods as case studies.
+            </p>
+          </div>
+          
+          
+                    <div style="margin-bottom: 1.5rem;">
+            <p style="font-weight: 600; color: var(--color-navy) !important; margin-bottom: 0.25rem;">
+              Multi-Hazard Climate Risk and Parametric Insurance
+            </p>
+            <p style="color: #666; font-size: 0.9rem; line-height: 1.7;">
+              Dinal Bhoola and Wade Reddy (Honours Actuarial Science) are
+              developing a multi-hazard climate risk assessment for South
+              Africa and evaluating parametric insurance structures as a
+              mechanism for transferring climate risk.
+            </p>
+          </div>
+          
+          
+                    <div style="margin-bottom: 1.5rem;">
+            <p style="font-weight: 600; color: var(--color-navy) !important; margin-bottom: 0.25rem;">
+              Pricing European Commodity Options Using Normalising Flows
+            </p>
+            <p style="color: #666; font-size: 0.9rem; line-height: 1.7;">
+              Keletso Mabelane (MSc Statistics) is developing normalising flow
+              methods for pricing European commodity options, moving beyond
+              restrictive distributional assumptions to capture the complex
+              behaviour of commodity price dynamics.
+            </p>
+          </div>
+          
+          
+                    <div style="margin-bottom: 1.5rem;">
+            <p style="font-weight: 600; color: var(--color-navy) !important; margin-bottom: 0.25rem;">
+              Towards More Reliable Seasonal Climate Forecasts
+            </p>
+            <p style="color: #666; font-size: 0.9rem; line-height: 1.7;">
+              Zahir Nikraftar (PhD Computer Science, Queen Mary University of
+              London) is developing deep learning methods for bias correction
+              of seasonal forecasting models, with the aim of improving the
+              reliability of climate forecasts used in risk assessment across
+              Africa. His related work with Prof. Rendani Mbuvha on impact-based
+              skill evaluation of seasonal precipitation forecasts appeared in
+              <em>Earth's Future</em> (2024).
+            </p>
+          </div>
+          
+          
+                    <div style="margin-bottom: 1.5rem;">
+            <p style="font-weight: 600; color: var(--color-navy) !important; margin-bottom: 0.25rem;">
+              Advancing Seasonal Weather Risk Assessment Using Machine Learning
+            </p>
+            <p style="color: #666; font-size: 0.9rem; line-height: 1.7;">
+              Annine Duclaire Kenne (PhD Statistics) is developing machine
+              learning methods to improve seasonal weather risk assessment,
+              building on her earlier work on drought prediction over Cameroon
+              and her research on deep learning for climate applications.
+            </p>
+          </div>
+          
+          
+                    <div style="margin-bottom: 1.5rem;">
+            <p style="font-weight: 600; color: var(--color-navy) !important; margin-bottom: 0.25rem;">
+              Climate Health Nexus
+            </p>
+            <p style="color: #666; font-size: 0.9rem; line-height: 1.7;">
+              Abdoulaye Diop (PhD Statistics, University of Manchester) is
+              researching the intersection of climate-related health and
+              sustainable development, building on his WASCAL-funded work on
+              multi-hazard risks to staple crop yields in the Sahel and his
+              development of high-resolution precipitation forecasting
+              pipelines for West Africa.
+            </p>
+          </div>
+          
+                    <div style="margin-bottom: 1.5rem;">
+            <p style="font-weight: 600; color: var(--color-navy) !important; margin-bottom: 0.25rem;">
+              Forecast Skill Decay in AI-Based Weather Models
+            </p>
+            <p style="color: #666; font-size: 0.9rem; line-height: 1.7;">
+              Kopano Motebu (Honours Mathematical Statistics) is statistically
+              characterising how forecast skill decays with lead time in
+              AI-based medium-range weather models, examining the practical
+              limits of machine learning weather prediction.
+            </p>
+          </div>
+          
+          
+                    <div style="margin-bottom: 1.5rem;">
+            <p style="font-weight: 600; color: var(--color-navy) !important; margin-bottom: 0.25rem;">
+              Heat Stress Impacts on Labour Productivity and Crop Yields
+            </p>
+            <p style="color: #666; font-size: 0.9rem; line-height: 1.7;">
+              Luke Cable and Luthando Zondi (Honours Actuarial Science) are
+              examining how heat stress affects labour productivity and crop
+              yields in South Africa, quantifying the economic and social
+              consequences of rising temperatures.
+            </p>
+          </div>
+          
+                    <div style="margin-bottom: 1.5rem;">
+            <p style="font-weight: 600; color: var(--color-navy) !important; margin-bottom: 0.25rem;">
+              Mortality Forecasting Using Recurrent Neural Networks
+            </p>
+            <p style="color: #666; font-size: 0.9rem; line-height: 1.7;">
+              Rohan Bodalina and Jolan Govender (Honours Actuarial Science) are
+              developing recurrent neural network models for mortality
+              forecasting, exploring how deep learning architectures compare
+              with established stochastic mortality models for applications in
+              life insurance and longevity risk.
+            </p>
+          </div>
+          
+          
+          <div>
+            <p style="font-weight: 600; color: var(--color-navy) !important; margin-bottom: 0.25rem;">
+              Developing Collaborations
+            </p>
+            <p style="color: #666; font-size: 0.9rem; line-height: 1.7;">
+              We are building partnerships with industry and academic
+              institutions to expand our research capacity and create
+              opportunities for future publications and conference presentations.
+            </p>
+          </div>
+          
+          
+          
+
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+```
