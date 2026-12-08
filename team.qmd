@@ -856,6 +856,30 @@ title: "Team"
 </div>
 
 
+<!-- Michael Falk -->
+<div class="team-card-compact" onclick="openCard(this)" data-member="michael">
+  <button class="close-btn" onclick="event.stopPropagation(); closeAllCards()">×</button>
+  <img src="images/team/Michael_F.jpg" alt="Michael Falk" class="team-photo">
+  <div class="team-name-compact">Michael Falk</div>
+  <div class="team-role-compact">Masters Student in Data Science</div>
+  <div class="team-badges-compact">
+    <span class="team-badge">Survival Analysis</span>
+    <span class="team-badge">Competing Risks</span>
+    <span class="team-badge">Neural Additive Models</span>
+    <span class="team-badge">Risk Set Sampling</span>
+  </div>
+
+  <!-- SOCIAL LINKS -->
+  <div class="social-links" onclick="event.stopPropagation()">
+    <a href="https://www.linkedin.com/in/michael-falk-77548b256/" class="social-link linkedin" title="LinkedIn" target="_blank">in</a>
+  </div>
+
+  <div class="team-bio-full">
+    <p class="bio-text">Michael Falk is an MSc Data Science student at WITS, where his research - CRISP-NAM for Survival Analysis under Competing Risks using Risk Set Sampling - develops interpretable neural additive models for survival analysis in settings where individuals may experience more than one type of event. Competing risks arise wherever a subject can fail from several mutually exclusive causes, from clinical studies to insurance portfolios, and conventional survival models often struggle to capture complex, non-linear covariate effects while remaining interpretable. His work brings neural additive models - deep learning architectures designed to retain the interpretability of additive regression - together with risk set sampling.</p>
+    <p class="bio-text">Before turning to data science, he spent two years as a Software Engineer / DevOps at <a href="https://ssquared.dev/" target="_blank">S-Squared</a> (2023–2025), following his undergraduate studies at <a href="https://www.belgiumcampus.ac.za/" target="_blank">Belgium Campus</a> (2019–2023). He joined the MSc in Data Science at the <a href="https://www.wits.ac.za/" target="_blank">University of the Witwatersrand</a> in 2025.</p>
+  </div>
+</div>
+
     </div>
   </div>
 </div>
