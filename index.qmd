@@ -7,7 +7,6 @@ format:
 ---
 
 ```{=html}
-
 <style>
 .hero-canvas {
   position: fixed;
@@ -209,16 +208,16 @@ format:
   const DOT_WHITE = 'rgba(255, 255, 255, 0.75)';
   const DOT_GOLD  = 'rgba(212, 175, 85, 0.95)';
   const LINE_RGB  = '212, 175, 85';
-  const LINK_DIST = 140;
+  const LINK_DIST = 150;
   const MOUSE_RADIUS = 130;
   const MOUSE_FORCE = 0.12;
   const OFFSET_DAMP = 0.92;
 
   function buildParticles() {
     const isMobile = W < 700;
-    const divisor = isMobile ? 20000 : 14000;
-    const cap     = isMobile ? 60 : 130;
-    const target  = Math.min(Math.max(Math.floor((W * H) / divisor), 20), cap);
+    const divisor = isMobile ? 26000 : 18000;
+    const cap     = isMobile ? 50 : 100;
+    const target  = Math.min(Math.max(Math.floor((W * H) / divisor), 18), cap);
 
     particles = [];
     for (let i = 0; i < target; i++) {

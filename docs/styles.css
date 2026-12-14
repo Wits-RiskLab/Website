@@ -418,7 +418,7 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: 700;
   margin: 0 auto 1rem;
   box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-  quobject-fit: cover;
+  object-fit: cover;
   background-color: var(--color-navy);
 }
 
@@ -684,11 +684,7 @@ main#quarto-document-content {
   padding: 0 !important;
 }
 
-.quarto-title-block,
-.breadcrumb,
-.navbar-header .nav-item .nav-link:first-child {
-  /* hide default breadcrumb on some pages if needed */
-}
+
 
 /* Remove default padding from pages */
 .quarto-page-columns .content {
@@ -773,4 +769,157 @@ p[style*="color: #444"] {
 
 
 .container { position: relative; z-index: 3; }
+.page-footer { position: relative; z-index: 3; }
+
+/* ============================================================
+   MOBILE OPTIMISATION
+   ============================================================ */
+
+html { -webkit-text-size-adjust: 100%; }
+img  { max-width: 100%; height: auto; }
+
+/* Stop long URLs in bios/intro text from causing horizontal scroll */
+.bio-text a,
+.research-card-text a,
+p a {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* --- Phones & small tablets (≤ 768px) --- */
+@media (max-width: 768px) {
+
+  /* Hero: svh avoids the mobile URL-bar jump, tighter spacing */
+  .hero-section {
+    min-height: 100vh;   /* fallback */
+    min-height: 100svh;  /* stable on phones */
+  }
+  .hero-content { padding: 1rem; }
+  .hero-title   { font-size: 2rem; }
+  .hero-tagline { font-size: 1rem; }
+  .hero-subtitle { font-size: 0.9rem; margin-bottom: 1.25rem; }
+  .hero-logo { width: 100px; height: 100px; margin-bottom: 1rem; }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.75rem;
+  }
+  .hero-btn-primary,
+  .hero-btn-secondary {
+    width: 100%;
+    text-align: center;
+    padding: 0.85rem 1rem !important;
+    font-size: 0.95rem !important;
+  }
+
+  /* Stats bar */
+  .stats-bar { padding: 2rem 1rem; }
+  .stats-bar .stat-number { font-size: 1.75rem; }
+  .stats-bar .stat-label  { font-size: 0.7rem; letter-spacing: 1px; }
+
+  /* Section headings */
+  .section-title-wrapper { margin-bottom: 2rem; padding: 0 1rem; }
+  .section-title-wrapper h2 { font-size: 1.6rem; }
+
+  /* Cards: research / about / partner / contact */
+  .research-card,
+  .partner-card,
+  .about-academic-card,
+  .contact-card { padding: 1.25rem !important; }
+
+  .research-card-icon {
+    width: 48px; height: 48px;
+    font-size: 1.35rem; margin-bottom: 1rem;
+  }
+  .research-card-title { font-size: 1.05rem; }
+  .research-card-text  { font-size: 0.92rem; line-height: 1.65; }
+
+  .about-value-card { gap: 0.75rem; }
+  .about-value-icon { width: 40px; height: 40px; font-size: 1.2rem; }
+
+  .partner-abbr { width: 64px; height: 64px; font-size: 1.2rem; }
+
+  .contact-section { padding: 3rem 0; }
+  .page-footer     { padding: 2rem 0 !important; }
+
+  /* ---------- Team cards (override inline styles from team.qmd) ---------- */
+  .team-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1rem !important;
+    padding: 0 0.75rem !important;
+  }
+  .team-card-compact {
+    padding: 1.25rem !important;
+    border-radius: 12px !important;
+  }
+  .team-photo {
+    width: 96px !important;
+    height: 96px !important;
+    margin-bottom: 1rem !important;
+    border-width: 3px !important;
+  }
+  .team-name-compact { font-size: 1.1rem !important; }
+  .team-role-compact { font-size: 0.85rem !important; }
+
+  /* Expanded card becomes a near-full-screen sheet */
+  .team-card-compact.active {
+    width: 96vw !important;
+    max-width: none !important;
+    max-height: 92vh !important;
+    max-height: 92svh !important;
+    border-radius: 16px !important;
+    padding: 1rem !important;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
+  }
+  .team-card-compact.active .team-photo {
+    width: 84px !important;
+    height: 84px !important;
+    margin-top: 0.5rem !important;
+  }
+  .team-card-compact.active .team-bio-full {
+    padding: 1rem !important;
+    margin-top: 1rem !important;
+  }
+  .close-btn {
+    width: 44px !important;      /* bigger tap target */
+    height: 44px !important;
+    top: 0.75rem !important;
+    right: 0.75rem !important;
+  }
+
+  /* Cancel the desktop rule that forces .bio-text to 1.05rem / weight 600 */
+  .bio-text,
+  p[style*="color: #666"],
+  p[style*="color: #444"] {
+    font-size: 0.95rem !important;
+    font-weight: 400 !important;
+    line-height: 1.65 !important;
+  }
+
+  /* Social icons */
+  .social-links { gap: 0.6rem; margin-top: 1rem; padding-top: 1rem; }
+  .social-link  { width: 40px; height: 40px; font-size: 0.8rem; }
+}
+
+/* --- Small phones (≤ 480px) --- */
+@media (max-width: 480px) {
+  .hero-title   { font-size: 1.7rem; }
+  .hero-tagline { font-size: 0.95rem; }
+  .hero-subtitle { font-size: 0.85rem; }
+
+  .stats-bar .stat-number { font-size: 1.5rem; }
+  .stats-bar .stat-label  { font-size: 0.65rem; }
+
+  .section-title-wrapper h2 { font-size: 1.4rem; }
+
+  .hero-badges .badge { font-size: 0.75rem !important; }
+  .team-badge { font-size: 0.7rem !important; padding: 0.2rem 0.5rem !important; }
+  .team-badges-compact { gap: 0.3rem !important; }
+
+  /* Keep the navbar brand from wrapping awkwardly */
+  .navbar { padding: 0.5rem 0.75rem !important; }
+  .navbar-brand .navbar-title { font-size: 0.9rem !important; }
+}
 .page-footer { position: relative; z-index: 3; }
