@@ -199,14 +199,16 @@ format:
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   let W = 0, H = 0, DPR = 1, particles = [];
-  const mouse = { x: -9999, y: -9999, active: false };
-    let lastScrollY = window.scrollY;
+    const mouse = { x: -9999, y: -9999, active: false };
+  let lastScrollY = window.scrollY;
+  let smoothScrollY = window.scrollY;
+  let mouseStrength = 0;
 
   const DOT_WHITE = 'rgba(255, 255, 255, 0.75)';
   const DOT_GOLD  = 'rgba(212, 175, 85, 0.95)';
   const LINE_RGB  = '212, 175, 85';
   const LINK_DIST = 180;
-  const MOUSE_RADIUS = 200;
+  const MOUSE_RADIUS = 150;
 
     let lastW = 0, lastH = 0;
   function resize() {
@@ -219,7 +221,7 @@ format:
     const widthChanged = Math.abs(newW - lastW) > 30;
     const heightChanged = Math.abs(newH - lastH) > 150;
     if (!widthChanged && !heightChanged && particles.length > 0) {
-      // Still resize canvas to match current visual viewport, no rebuild
+      // Still resize canvas to match current visual viewport
       W = newW; H = newH;
       canvas.width = W * DPR;
       canvas.height = H * DPR;
@@ -239,9 +241,9 @@ format:
 
     // Fewer particles on small screens
     const isMobile = W < 700;
-    const divisor = isMobile ? 9000 : 5000;
-    const cap = isMobile ? 120 : 280;
-    const target = Math.min(Math.max(Math.floor((W * H) / divisor), 30), cap);
+    const divisor = isMobile ? 18000 : 12000;
+    const cap = isMobile ? 70 : 150;
+    const target = Math.min(Math.max(Math.floor((W * H) / divisor), 24), cap);
     particles = [];
     for (let i = 0; i < target; i++) {
       particles.push({
@@ -257,9 +259,12 @@ format:
 
    function drawFrame() {
     // Scroll the particle field with the page
-    const currentScrollY = window.scrollY;
-    const scrollDelta = currentScrollY - lastScrollY;
-    lastScrollY = currentScrollY;
+    moothScrollY += (window.scrollY - smoothScrollY) * 0.15;
+    let scrollDelta = smoothScrollY - lastScrollY;
+    const MAX_SCROLL_STEP = 40;
+    if (scrollDelta > MAX_SCROLL_STEP) scrollDelta = MAX_SCROLL_STEP;
+    if (scrollDelta < -MAX_SCROLL_STEP) scrollDelta = -MAX_SCROLL_STEP;
+    lastScrollY += scrollDelta;
 
     if (scrollDelta !== 0) {
       for (const p of particles) {
@@ -272,13 +277,15 @@ format:
     ctx.clearRect(0, 0, W, H);
     
 
+        mouseStrength += ((mouse.active ? 1 : 0) - mouseStrength) * 0.08;
+
     for (const p of particles) {
-      if (mouse.active) {
+      if (mouseStrength > 0.01) {
         const dx = p.x - mouse.x, dy = p.y - mouse.y;
         const d2 = dx * dx + dy * dy;
         if (d2 < MOUSE_RADIUS * MOUSE_RADIUS && d2 > 1) {
           const d = Math.sqrt(d2);
-          const f = (1 - d / MOUSE_RADIUS) * 0.18;
+          const f = (1 - d / MOUSE_RADIUS) * 0.12 * mouseStrength;
           p.vx += (dx / d) * f;
           p.vy += (dy / d) * f;
         }
@@ -326,6 +333,7 @@ format:
   function stop() { running = false; if (rafId) cancelAnimationFrame(rafId); rafId = null; }
 
     window.addEventListener('pointermove', (e) => {
+    if (e.pointerType !== 'mouse') return;
     mouse.x = e.clientX;
     mouse.y = e.clientY;
     mouse.active = true;
@@ -334,7 +342,14 @@ format:
   window.addEventListener('touchend', () => { mouse.active = false; });
   document.addEventListener('mouseleave', () => { mouse.active = false; });
 
-  window.addEventListener('resize', () => { resize(); drawFrame(); });
+    let resizeTimer = null;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(() => { resize(); drawFrame(); }, 120);
+  });
+  window.addEventListener('orientationchange', () => {
+    setTimeout(() => { resize(); drawFrame(); }, 200);
+  });
   resize();
   drawFrame();
   if (!reduced) start();
