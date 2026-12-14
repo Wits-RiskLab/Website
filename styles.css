@@ -418,7 +418,7 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: 700;
   margin: 0 auto 1rem;
   box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-  quobject-fit: cover;
+  object-fit: cover;
   background-color: var(--color-navy);
 }
 
@@ -684,11 +684,7 @@ main#quarto-document-content {
   padding: 0 !important;
 }
 
-.quarto-title-block,
-.breadcrumb,
-.navbar-header .nav-item .nav-link:first-child {
-  /* hide default breadcrumb on some pages if needed */
-}
+
 
 /* Remove default padding from pages */
 .quarto-page-columns .content {
@@ -926,3 +922,4 @@ p a {
   .navbar { padding: 0.5rem 0.75rem !important; }
   .navbar-brand .navbar-title { font-size: 0.9rem !important; }
 }
+.page-footer { position: relative; z-index: 3; }
